@@ -41,11 +41,11 @@ AGENTS.md の6「おまかせの項目」への社長の答え（T-0381 への�
 - テーブル：なし
 - 依存するタスク：なし
 - 完了条件：
-  - [ ] パッケージ0個・ビルドなしで、index.html と ES モジュールの置き場ができ、画面 S-01〜S-04 を切り替える土台がある
-  - [ ] manifest（モックの data: URL と同じ内容。名前「講義時間管理アプリ」、display standalone）を用意し、ホーム画面に追加できる。Service Worker は作らない（判断事項2）
-  - [ ] 起動時に navigator.storage.persist() を呼ぶ（判断事項6）
-  - [ ] `node --test --test-reporter=dot` が動く（空でも通る）
-  - [ ] Playwright は、I-0630 の社長の答えが出てから入れる。答えが出ていなければ入れず、tasks.md の T-010 を止める
+  - [x] パッケージ0個・ビルドなしで、index.html と ES モジュールの置き場ができ、画面 S-01〜S-04 を切り替える土台がある
+  - [x] manifest（モックの data: URL と同じ内容。名前「講義時間管理アプリ」、display standalone）を用意し、ホーム画面に追加できる。Service Worker は作らない（判断事項2）
+  - [x] 起動時に navigator.storage.persist() を呼ぶ（判断事項6）
+  - [x] `node --test --test-reporter=dot` が動く（空でも通る）
+  - [x] Playwright は、I-0630 の社長の答えが出てから入れる。答えが出ていなければ入れず、tasks.md の T-010 を止める
 
 ### DB
 
